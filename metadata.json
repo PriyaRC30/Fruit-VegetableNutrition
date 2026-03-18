@@ -1,0 +1,5 @@
+{
+  "name": "Fruit & Veggie Nutrition Analyzer",
+  "description": "AI-powered nutrition analysis for fruits and vegetables from images, including texture, moisture, and weight estimation.",
+  "requestFramePermissions": []
+}

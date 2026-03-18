@@ -1,0 +1,9 @@
+[
+  {"name": "Apple", "calories": 52, "protein": 0.3, "carbs": 14, "fiber": 2.4, "density": 0.8},
+  {"name": "Banana", "calories": 89, "protein": 1.1, "carbs": 23, "fiber": 2.6, "density": 0.95},
+  {"name": "Orange", "calories": 47, "protein": 0.9, "carbs": 12, "fiber": 2.4, "density": 1.0},
+  {"name": "Carrot", "calories": 41, "protein": 0.9, "carbs": 10, "fiber": 2.8, "density": 1.03},
+  {"name": "Tomato", "calories": 18, "protein": 0.9, "carbs": 3.9, "fiber": 1.2, "density": 0.94},
+  {"name": "Broccoli", "calories": 34, "protein": 2.8, "carbs": 7, "fiber": 2.6, "density": 0.4},
+  {"name": "Potato", "calories": 77, "protein": 2, "carbs": 17, "fiber": 2.2, "density": 1.05}
+]
